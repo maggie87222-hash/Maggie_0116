@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(199, 102, 72);
+    background-image: url(../images/dc.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: 200px;
+
+}
+h1{
+    color: rgb(128, 222, 87) !important;
+}
+h2{
+    color: rgb(25, 157, 144);
+}
+h3{
+    color: rgb(252, 220, 199);
+}
+h1, h2, h3, a{
+    font-family: 標楷體;
+}
+[title="瀏覽這個頁面的翻譯版本。"]{
+    color: rgb(222, 17, 17);
+}
+[href="/pages/translations/"]{
+    color: rgb(222, 17, 17);
+}
